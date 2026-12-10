@@ -1,0 +1,2725 @@
+{
+ "urls": {
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-236.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 52,
+   "data_licenses": 52,
+   "pdf_chars": 49572,
+   "missing_full": [
+    "釧海共第9号"
+   ],
+   "data_cores": 38,
+   "pdf_cores": 38,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-237.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 17,
+   "data_licenses": 17,
+   "pdf_chars": 7351,
+   "missing_full": [],
+   "data_cores": 6,
+   "pdf_cores": 6,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-239.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 19,
+   "data_licenses": 19,
+   "pdf_chars": 24924,
+   "missing_full": [
+    "檜海共第16号",
+    "留海共第9号"
+   ],
+   "data_cores": 18,
+   "pdf_cores": 17,
+   "missing_in_pdf": [
+    "共第16号"
+   ],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-240.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 21,
+   "data_licenses": 21,
+   "pdf_chars": 9932,
+   "missing_full": [],
+   "data_cores": 9,
+   "pdf_cores": 9,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-242.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 70,
+   "data_licenses": 70,
+   "pdf_chars": 61676,
+   "missing_full": [
+    "胆海共第9号"
+   ],
+   "data_cores": 68,
+   "pdf_cores": 68,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-243.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 67,
+   "data_licenses": 67,
+   "pdf_chars": 33329,
+   "missing_full": [],
+   "data_cores": 23,
+   "pdf_cores": 23,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-245.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 27,
+   "data_licenses": 27,
+   "pdf_chars": 29251,
+   "missing_full": [
+    "石後海共第2号"
+   ],
+   "data_cores": 26,
+   "pdf_cores": 27,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "共第9号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-246.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 11,
+   "data_licenses": 11,
+   "pdf_chars": 9915,
+   "missing_full": [],
+   "data_cores": 4,
+   "pdf_cores": 4,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-248.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 41,
+   "data_licenses": 41,
+   "pdf_chars": 27557,
+   "missing_full": [
+    "渡胆海共第2号"
+   ],
+   "data_cores": 40,
+   "pdf_cores": 41,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "共第9号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-250.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 33,
+   "data_licenses": 33,
+   "pdf_chars": 25576,
+   "missing_full": [
+    "宗海共第37号",
+    "宗海共第9号"
+   ],
+   "data_cores": 20,
+   "pdf_cores": 19,
+   "missing_in_pdf": [
+    "共第37号"
+   ],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-251.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 9,
+   "data_licenses": 9,
+   "pdf_chars": 3500,
+   "missing_full": [],
+   "data_cores": 3,
+   "pdf_cores": 3,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-253.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 34,
+   "data_licenses": 34,
+   "pdf_chars": 34998,
+   "missing_full": [],
+   "data_cores": 34,
+   "pdf_cores": 34,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-256.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 40,
+   "data_licenses": 40,
+   "pdf_chars": 29330,
+   "missing_full": [
+    "日海共第9号"
+   ],
+   "data_cores": 40,
+   "pdf_cores": 40,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-257.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 7,
+   "data_licenses": 7,
+   "pdf_chars": 3047,
+   "missing_full": [
+    "サマロ海区第1号"
+   ],
+   "data_cores": 1,
+   "pdf_cores": 1,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-258.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 1,
+   "data_licenses": 1,
+   "error": "download failed"
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-259.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 47,
+   "data_licenses": 47,
+   "pdf_chars": 57036,
+   "missing_full": [],
+   "data_cores": 47,
+   "pdf_cores": 49,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "共第37号",
+    "共第9号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-260.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 23,
+   "data_licenses": 23,
+   "pdf_chars": 11814,
+   "missing_full": [],
+   "data_cores": 8,
+   "pdf_cores": 8,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-262.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 30,
+   "data_licenses": 30,
+   "pdf_chars": 26166,
+   "missing_full": [
+    "網海共第9号"
+   ],
+   "data_cores": 30,
+   "pdf_cores": 30,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-263.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 13,
+   "data_licenses": 13,
+   "pdf_chars": 5686,
+   "missing_full": [],
+   "data_cores": 3,
+   "pdf_cores": 3,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-265.pdf": {
+   "prefectures": [
+    "青森県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 114,
+   "data_licenses": 114,
+   "pdf_chars": 61619,
+   "missing_full": [],
+   "data_cores": 60,
+   "pdf_cores": 60,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-266.pdf": {
+   "prefectures": [
+    "青森県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 77,
+   "data_licenses": 77,
+   "pdf_chars": 37405,
+   "missing_full": [],
+   "data_cores": 71,
+   "pdf_cores": 74,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "区第140号",
+    "区第141号",
+    "区第142号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-267.pdf": {
+   "prefectures": [
+    "青森県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 22,
+   "data_licenses": 22,
+   "pdf_chars": 11638,
+   "missing_full": [],
+   "data_cores": 12,
+   "pdf_cores": 12,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-268.pdf": {
+   "prefectures": [
+    "岩手県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 92,
+   "data_licenses": 92,
+   "pdf_chars": 53858,
+   "missing_full": [],
+   "data_cores": 56,
+   "pdf_cores": 56,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-269.pdf": {
+   "prefectures": [
+    "岩手県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 136,
+   "data_licenses": 136,
+   "error": "download failed"
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-274.pdf": {
+   "prefectures": [
+    "秋田県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 11,
+   "data_licenses": 11,
+   "pdf_chars": 14943,
+   "missing_full": [],
+   "data_cores": 11,
+   "pdf_cores": 11,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-275.pdf": {
+   "prefectures": [
+    "秋田県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 23,
+   "data_licenses": 23,
+   "pdf_chars": 10531,
+   "missing_full": [],
+   "data_cores": 23,
+   "pdf_cores": 23,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-276.pdf": {
+   "prefectures": [
+    "秋田県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 11,
+   "data_licenses": 11,
+   "pdf_chars": 5281,
+   "missing_full": [],
+   "data_cores": 11,
+   "pdf_cores": 12,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "定第1号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-277.pdf": {
+   "prefectures": [
+    "山形県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 4,
+   "data_licenses": 4,
+   "pdf_chars": 5918,
+   "missing_full": [],
+   "data_cores": 4,
+   "pdf_cores": 4,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-278.pdf": {
+   "prefectures": [
+    "秋田県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 1,
+   "data_licenses": 1,
+   "pdf_chars": 452,
+   "missing_full": [],
+   "data_cores": 1,
+   "pdf_cores": 1,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-279.pdf": {
+   "prefectures": [
+    "福島県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 27,
+   "data_licenses": 27,
+   "pdf_chars": 15848,
+   "missing_full": [],
+   "data_cores": 27,
+   "pdf_cores": 27,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-280.pdf": {
+   "prefectures": [
+    "福島県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 6,
+   "data_licenses": 6,
+   "pdf_chars": 5780,
+   "missing_full": [],
+   "data_cores": 6,
+   "pdf_cores": 6,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-281.pdf": {
+   "prefectures": [
+    "茨城県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 15,
+   "data_licenses": 15,
+   "pdf_chars": 13081,
+   "missing_full": [],
+   "data_cores": 15,
+   "pdf_cores": 15,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-282.pdf": {
+   "prefectures": [
+    "茨城県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 1,
+   "data_licenses": 1,
+   "pdf_chars": 674,
+   "missing_full": [],
+   "data_cores": 1,
+   "pdf_cores": 1,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-285.pdf": {
+   "prefectures": [
+    "千葉県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 60,
+   "data_licenses": 60,
+   "pdf_chars": 49258,
+   "missing_full": [],
+   "data_cores": 57,
+   "pdf_cores": 57,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-286.pdf": {
+   "prefectures": [
+    "千葉県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 37,
+   "data_licenses": 37,
+   "pdf_chars": 13170,
+   "missing_full": [],
+   "data_cores": 28,
+   "pdf_cores": 28,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-287.pdf": {
+   "prefectures": [
+    "千葉県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 10,
+   "data_licenses": 10,
+   "pdf_chars": 3096,
+   "missing_full": [],
+   "data_cores": 10,
+   "pdf_cores": 11,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "定第5号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-288.pdf": {
+   "prefectures": [
+    "東京都"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 40,
+   "data_licenses": 40,
+   "pdf_chars": 8887,
+   "missing_full": [],
+   "data_cores": 40,
+   "pdf_cores": 40,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-289.pdf": {
+   "prefectures": [
+    "神奈川県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 18,
+   "data_licenses": 18,
+   "error": "download failed"
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-290.pdf": {
+   "prefectures": [
+    "神奈川県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 60,
+   "data_licenses": 60,
+   "error": "download failed"
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-291.pdf": {
+   "prefectures": [
+    "神奈川県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 20,
+   "data_licenses": 20,
+   "pdf_chars": 6410,
+   "missing_full": [],
+   "data_cores": 20,
+   "pdf_cores": 21,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "定第9号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-292.pdf": {
+   "prefectures": [
+    "新潟県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 38,
+   "data_licenses": 36,
+   "pdf_chars": 23485,
+   "missing_full": [],
+   "data_cores": 36,
+   "pdf_cores": 36,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-293.pdf": {
+   "prefectures": [
+    "新潟県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 21,
+   "data_licenses": 21,
+   "pdf_chars": 12173,
+   "missing_full": [],
+   "data_cores": 21,
+   "pdf_cores": 22,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "区第9号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-294.pdf": {
+   "prefectures": [
+    "新潟県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 23,
+   "data_licenses": 23,
+   "pdf_chars": 7701,
+   "missing_full": [
+    "新定第1号",
+    "新定第2号",
+    "新定第3号",
+    "新定第4号",
+    "新定第5号",
+    "新定第6号"
+   ],
+   "data_cores": 17,
+   "pdf_cores": 17,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-295.pdf": {
+   "prefectures": [
+    "新潟県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 43,
+   "data_licenses": 43,
+   "pdf_chars": 33852,
+   "missing_full": [],
+   "data_cores": 43,
+   "pdf_cores": 43,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-296.pdf": {
+   "prefectures": [
+    "新潟県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 6,
+   "data_licenses": 6,
+   "pdf_chars": 3373,
+   "missing_full": [],
+   "data_cores": 6,
+   "pdf_cores": 6,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-298.pdf": {
+   "prefectures": [
+    "富山県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 10,
+   "data_licenses": 10,
+   "pdf_chars": 16686,
+   "missing_full": [],
+   "data_cores": 10,
+   "pdf_cores": 10,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-300.pdf": {
+   "prefectures": [
+    "富山県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 76,
+   "data_licenses": 76,
+   "pdf_chars": 30100,
+   "missing_full": [],
+   "data_cores": 76,
+   "pdf_cores": 80,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "共第6号",
+    "定第3号",
+    "定第64号",
+    "定第6号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-304.pdf": {
+   "prefectures": [
+    "福井県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 33,
+   "data_licenses": 33,
+   "pdf_chars": 20534,
+   "missing_full": [],
+   "data_cores": 33,
+   "pdf_cores": 33,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-305.pdf": {
+   "prefectures": [
+    "福井県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 78,
+   "data_licenses": 78,
+   "pdf_chars": 23605,
+   "missing_full": [],
+   "data_cores": 78,
+   "pdf_cores": 78,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-306.pdf": {
+   "prefectures": [
+    "福井県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 40,
+   "data_licenses": 40,
+   "pdf_chars": 11251,
+   "missing_full": [],
+   "data_cores": 40,
+   "pdf_cores": 40,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-307.pdf": {
+   "prefectures": [
+    "静岡県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 20,
+   "data_licenses": 20,
+   "pdf_chars": 23172,
+   "missing_full": [],
+   "data_cores": 20,
+   "pdf_cores": 20,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-308.pdf": {
+   "prefectures": [
+    "静岡県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 69,
+   "data_licenses": 69,
+   "pdf_chars": 29322,
+   "missing_full": [],
+   "data_cores": 69,
+   "pdf_cores": 70,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "区第71号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-309.pdf": {
+   "prefectures": [
+    "静岡県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 15,
+   "data_licenses": 15,
+   "pdf_chars": 4599,
+   "missing_full": [],
+   "data_cores": 15,
+   "pdf_cores": 15,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-312.pdf": {
+   "prefectures": [
+    "三重県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 147,
+   "data_licenses": 147,
+   "pdf_chars": 104588,
+   "missing_full": [],
+   "data_cores": 147,
+   "pdf_cores": 147,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-313.pdf": {
+   "prefectures": [
+    "三重県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 839,
+   "data_licenses": 839,
+   "error": "download failed"
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-314.pdf": {
+   "prefectures": [
+    "三重県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 29,
+   "data_licenses": 29,
+   "error": "download failed"
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-317.pdf": {
+   "prefectures": [
+    "京都府"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 27,
+   "data_licenses": 27,
+   "pdf_chars": 7472,
+   "missing_full": [],
+   "data_cores": 27,
+   "pdf_cores": 27,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-318.pdf": {
+   "prefectures": [
+    "大阪府"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 56,
+   "data_licenses": 56,
+   "pdf_chars": 27485,
+   "missing_full": [],
+   "data_cores": 56,
+   "pdf_cores": 56,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-322.pdf": {
+   "prefectures": [
+    "兵庫県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 4,
+   "data_licenses": 4,
+   "pdf_chars": 1587,
+   "missing_full": [],
+   "data_cores": 4,
+   "pdf_cores": 4,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-323.pdf": {
+   "prefectures": [
+    "和歌山県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 129,
+   "data_licenses": 128,
+   "pdf_chars": 45414,
+   "missing_full": [],
+   "data_cores": 128,
+   "pdf_cores": 128,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-324.pdf": {
+   "prefectures": [
+    "和歌山県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 124,
+   "data_licenses": 124,
+   "pdf_chars": 38564,
+   "missing_full": [],
+   "data_cores": 124,
+   "pdf_cores": 124,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-325.pdf": {
+   "prefectures": [
+    "和歌山県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 10,
+   "data_licenses": 10,
+   "pdf_chars": 2362,
+   "missing_full": [],
+   "data_cores": 10,
+   "pdf_cores": 10,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-326.pdf": {
+   "prefectures": [
+    "鳥取県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 6,
+   "data_licenses": 6,
+   "pdf_chars": 8068,
+   "missing_full": [],
+   "data_cores": 6,
+   "pdf_cores": 6,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-327.pdf": {
+   "prefectures": [
+    "鳥取県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 14,
+   "data_licenses": 14,
+   "pdf_chars": 7899,
+   "missing_full": [],
+   "data_cores": 14,
+   "pdf_cores": 14,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-328.pdf": {
+   "prefectures": [
+    "鳥取県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 1,
+   "data_licenses": 1,
+   "pdf_chars": 481,
+   "missing_full": [],
+   "data_cores": 1,
+   "pdf_cores": 1,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-329.pdf": {
+   "prefectures": [
+    "島根県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 109,
+   "data_licenses": 109,
+   "pdf_chars": 50395,
+   "missing_full": [],
+   "data_cores": 109,
+   "pdf_cores": 109,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-330.pdf": {
+   "prefectures": [
+    "島根県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 126,
+   "data_licenses": 126,
+   "error": "download failed"
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-332.pdf": {
+   "prefectures": [
+    "岡山県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 200,
+   "data_licenses": 200,
+   "pdf_chars": 101237,
+   "missing_full": [],
+   "data_cores": 200,
+   "pdf_cores": 200,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-333.pdf": {
+   "prefectures": [
+    "岡山県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 122,
+   "data_licenses": 122,
+   "pdf_chars": 57293,
+   "missing_full": [],
+   "data_cores": 122,
+   "pdf_cores": 122,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-334.pdf": {
+   "prefectures": [
+    "広島県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 457,
+   "data_licenses": 457,
+   "pdf_chars": 169010,
+   "missing_full": [],
+   "data_cores": 457,
+   "pdf_cores": 457,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-336.pdf": {
+   "prefectures": [
+    "山口県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 137,
+   "data_licenses": 137,
+   "pdf_chars": 135235,
+   "missing_full": [],
+   "data_cores": 137,
+   "pdf_cores": 137,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-338.pdf": {
+   "prefectures": [
+    "山口県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 9,
+   "data_licenses": 9,
+   "pdf_chars": 2286,
+   "missing_full": [],
+   "data_cores": 9,
+   "pdf_cores": 9,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-339.pdf": {
+   "prefectures": [
+    "徳島県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 162,
+   "data_licenses": 162,
+   "pdf_chars": 89240,
+   "missing_full": [],
+   "data_cores": 162,
+   "pdf_cores": 164,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "共第182号",
+    "区第69号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-340.pdf": {
+   "prefectures": [
+    "徳島県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 130,
+   "data_licenses": 130,
+   "pdf_chars": 63781,
+   "missing_full": [],
+   "data_cores": 130,
+   "pdf_cores": 131,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "区第206号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-341.pdf": {
+   "prefectures": [
+    "徳島県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 2,
+   "data_licenses": 2,
+   "pdf_chars": 794,
+   "missing_full": [],
+   "data_cores": 2,
+   "pdf_cores": 2,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-342.pdf": {
+   "prefectures": [
+    "香川県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 244,
+   "data_licenses": 244,
+   "pdf_chars": 102456,
+   "missing_full": [],
+   "data_cores": 244,
+   "pdf_cores": 244,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-344.pdf": {
+   "prefectures": [
+    "香川県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 4,
+   "data_licenses": 4,
+   "pdf_chars": 2121,
+   "missing_full": [],
+   "data_cores": 4,
+   "pdf_cores": 5,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "共第307号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-345.pdf": {
+   "prefectures": [
+    "愛媛県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 297,
+   "data_licenses": 297,
+   "pdf_chars": 126885,
+   "missing_full": [],
+   "data_cores": 131,
+   "pdf_cores": 131,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-346.pdf": {
+   "prefectures": [
+    "愛媛県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 492,
+   "data_licenses": 490,
+   "pdf_chars": 145608,
+   "missing_full": [],
+   "data_cores": 250,
+   "pdf_cores": 250,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-347.pdf": {
+   "prefectures": [
+    "高知県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 674,
+   "data_licenses": 674,
+   "pdf_chars": 208597,
+   "missing_full": [],
+   "data_cores": 674,
+   "pdf_cores": 674,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-348.pdf": {
+   "prefectures": [
+    "高知県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 121,
+   "data_licenses": 121,
+   "pdf_chars": 45720,
+   "missing_full": [],
+   "data_cores": 121,
+   "pdf_cores": 121,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-350.pdf": {
+   "prefectures": [
+    "福岡県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 31,
+   "data_licenses": 31,
+   "pdf_chars": 39200,
+   "missing_full": [],
+   "data_cores": 31,
+   "pdf_cores": 31,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-351.pdf": {
+   "prefectures": [
+    "福岡県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 58,
+   "data_licenses": 58,
+   "pdf_chars": 19201,
+   "missing_full": [],
+   "data_cores": 58,
+   "pdf_cores": 58,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-352.pdf": {
+   "prefectures": [
+    "福岡県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 2,
+   "data_licenses": 2,
+   "pdf_chars": 610,
+   "missing_full": [],
+   "data_cores": 2,
+   "pdf_cores": 2,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-353.pdf": {
+   "prefectures": [
+    "福岡県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 3,
+   "data_licenses": 3,
+   "pdf_chars": 4845,
+   "missing_full": [],
+   "data_cores": 3,
+   "pdf_cores": 3,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-354.pdf": {
+   "prefectures": [
+    "福岡県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 32,
+   "data_licenses": 32,
+   "pdf_chars": 10928,
+   "missing_full": [],
+   "data_cores": 32,
+   "pdf_cores": 32,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-355.pdf": {
+   "prefectures": [
+    "福岡県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 1,
+   "data_licenses": 1,
+   "pdf_chars": 1548,
+   "missing_full": [],
+   "data_cores": 1,
+   "pdf_cores": 1,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-356.pdf": {
+   "prefectures": [
+    "福岡県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 52,
+   "data_licenses": 52,
+   "pdf_chars": 18407,
+   "missing_full": [],
+   "data_cores": 52,
+   "pdf_cores": 52,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-357.pdf": {
+   "prefectures": [
+    "佐賀県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 22,
+   "data_licenses": 22,
+   "pdf_chars": 18697,
+   "missing_full": [],
+   "data_cores": 22,
+   "pdf_cores": 22,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-358.pdf": {
+   "prefectures": [
+    "佐賀県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 107,
+   "data_licenses": 107,
+   "pdf_chars": 36778,
+   "missing_full": [],
+   "data_cores": 107,
+   "pdf_cores": 107,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-359.pdf": {
+   "prefectures": [
+    "佐賀県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 2,
+   "data_licenses": 2,
+   "pdf_chars": 610,
+   "missing_full": [],
+   "data_cores": 2,
+   "pdf_cores": 2,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-360.pdf": {
+   "prefectures": [
+    "佐賀県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 3,
+   "data_licenses": 3,
+   "pdf_chars": 2265,
+   "missing_full": [],
+   "data_cores": 3,
+   "pdf_cores": 3,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-365.pdf": {
+   "prefectures": [
+    "熊本県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 22,
+   "data_licenses": 22,
+   "pdf_chars": 36475,
+   "missing_full": [],
+   "data_cores": 15,
+   "pdf_cores": 15,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-366.pdf": {
+   "prefectures": [
+    "熊本県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 347,
+   "data_licenses": 347,
+   "pdf_chars": 148111,
+   "missing_full": [],
+   "data_cores": 333,
+   "pdf_cores": 335,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "区第249号",
+    "区第304号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-367.pdf": {
+   "prefectures": [
+    "熊本県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 2,
+   "data_licenses": 2,
+   "pdf_chars": 642,
+   "missing_full": [],
+   "data_cores": 2,
+   "pdf_cores": 2,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-368.pdf": {
+   "prefectures": [
+    "熊本県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 21,
+   "data_licenses": 21,
+   "pdf_chars": 24023,
+   "missing_full": [
+    "有共第10号",
+    "有共第11号",
+    "有共第12号",
+    "有共第13号",
+    "有共第14号",
+    "有共第15号",
+    "有共第19号",
+    "有共第21号"
+   ],
+   "data_cores": 21,
+   "pdf_cores": 13,
+   "missing_in_pdf": [
+    "共第10号",
+    "共第11号",
+    "共第12号",
+    "共第13号",
+    "共第14号",
+    "共第15号",
+    "共第19号",
+    "共第21号"
+   ],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-369.pdf": {
+   "prefectures": [
+    "熊本県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 49,
+   "data_licenses": 49,
+   "pdf_chars": 34967,
+   "missing_full": [],
+   "data_cores": 49,
+   "pdf_cores": 49,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-370.pdf": {
+   "prefectures": [
+    "大分県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 79,
+   "data_licenses": 79,
+   "pdf_chars": 59679,
+   "missing_full": [],
+   "data_cores": 79,
+   "pdf_cores": 79,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-372.pdf": {
+   "prefectures": [
+    "大分県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 1,
+   "data_licenses": 1,
+   "pdf_chars": 695,
+   "missing_full": [],
+   "data_cores": 1,
+   "pdf_cores": 2,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "定第7号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-373.pdf": {
+   "prefectures": [
+    "宮崎県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 18,
+   "data_licenses": 18,
+   "pdf_chars": 14104,
+   "missing_full": [],
+   "data_cores": 18,
+   "pdf_cores": 18,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-374.pdf": {
+   "prefectures": [
+    "宮崎県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 48,
+   "data_licenses": 20,
+   "pdf_chars": 26890,
+   "missing_full": [],
+   "data_cores": 20,
+   "pdf_cores": 20,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-375.pdf": {
+   "prefectures": [
+    "宮崎県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 10,
+   "data_licenses": 10,
+   "pdf_chars": 3955,
+   "missing_full": [],
+   "data_cores": 10,
+   "pdf_cores": 10,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-376.pdf": {
+   "prefectures": [
+    "鹿児島県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 12,
+   "data_licenses": 12,
+   "pdf_chars": 6766,
+   "missing_full": [],
+   "data_cores": 12,
+   "pdf_cores": 12,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-378.pdf": {
+   "prefectures": [
+    "鹿児島県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 8,
+   "data_licenses": 8,
+   "pdf_chars": 12021,
+   "missing_full": [],
+   "data_cores": 8,
+   "pdf_cores": 8,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-379.pdf": {
+   "prefectures": [
+    "鹿児島県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 185,
+   "data_licenses": 185,
+   "pdf_chars": 63069,
+   "missing_full": [],
+   "data_cores": 185,
+   "pdf_cores": 185,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-381.pdf": {
+   "prefectures": [
+    "鹿児島県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 25,
+   "data_licenses": 25,
+   "pdf_chars": 7103,
+   "missing_full": [],
+   "data_cores": 25,
+   "pdf_cores": 25,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-382.pdf": {
+   "prefectures": [
+    "沖縄県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 27,
+   "data_licenses": 27,
+   "pdf_chars": 20516,
+   "missing_full": [],
+   "data_cores": 27,
+   "pdf_cores": 27,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-385.pdf": {
+   "prefectures": [
+    "農林水産大臣（有明海）"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 1,
+   "data_licenses": 1,
+   "pdf_chars": 1560,
+   "missing_full": [],
+   "data_cores": 1,
+   "pdf_cores": 1,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-386.pdf": {
+   "prefectures": [
+    "農林水産大臣（有明海）"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 11,
+   "data_licenses": 11,
+   "pdf_chars": 6194,
+   "missing_full": [],
+   "data_cores": 11,
+   "pdf_cores": 11,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-394.pdf": {
+   "prefectures": [
+    "宮城県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 117,
+   "data_licenses": 117,
+   "pdf_chars": 49674,
+   "missing_full": [],
+   "data_cores": 117,
+   "pdf_cores": 117,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-396.pdf": {
+   "prefectures": [
+    "宮城県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 34,
+   "data_licenses": 34,
+   "pdf_chars": 8384,
+   "missing_full": [],
+   "data_cores": 34,
+   "pdf_cores": 34,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-399.pdf": {
+   "prefectures": [
+    "大阪府"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 24,
+   "data_licenses": 24,
+   "pdf_chars": 13143,
+   "missing_full": [],
+   "data_cores": 24,
+   "pdf_cores": 24,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-400pdf": {
+   "prefectures": [
+    "佐賀県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 474,
+   "data_licenses": 474,
+   "pdf_chars": 156296,
+   "missing_full": [],
+   "data_cores": 474,
+   "pdf_cores": 474,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-401.pdf": {
+   "prefectures": [
+    "長崎県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 206,
+   "data_licenses": 205,
+   "pdf_chars": 213415,
+   "missing_full": [],
+   "data_cores": 79,
+   "pdf_cores": 79,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-404.pdf": {
+   "prefectures": [
+    "鹿児島県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 120,
+   "data_licenses": 120,
+   "pdf_chars": 26419,
+   "missing_full": [
+    "大特区も第10号",
+    "大特区も第11号",
+    "大特区も第12号",
+    "大特区も第13号",
+    "大特区も第14号",
+    "大特区も第15号",
+    "大特区も第16号",
+    "大特区も第17号",
+    "大特区も第18号",
+    "大特区も第19号",
+    "大特区も第1号",
+    "大特区も第20号",
+    "大特区も第21号",
+    "大特区も第22号",
+    "大特区も第23号",
+    "大特区も第24号",
+    "大特区も第25号",
+    "大特区も第2号",
+    "大特区も第3号",
+    "大特区も第4号",
+    "大特区も第5号",
+    "大特区も第6号",
+    "大特区も第7号",
+    "大特区も第8号",
+    "大特区も第9号"
+   ],
+   "data_cores": 96,
+   "pdf_cores": 96,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-405.pdf": {
+   "prefectures": [
+    "鹿児島県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 6,
+   "data_licenses": 6,
+   "pdf_chars": 2036,
+   "missing_full": [],
+   "data_cores": 6,
+   "pdf_cores": 6,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-406.pdf": {
+   "prefectures": [
+    "鹿児島県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 297,
+   "data_licenses": 297,
+   "pdf_chars": 89794,
+   "missing_full": [],
+   "data_cores": 297,
+   "pdf_cores": 297,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-407.pdf": {
+   "prefectures": [
+    "兵庫県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 150,
+   "data_licenses": 150,
+   "pdf_chars": 77621,
+   "missing_full": [],
+   "data_cores": 150,
+   "pdf_cores": 150,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-408.pdf": {
+   "prefectures": [
+    "広島県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 439,
+   "data_licenses": 439,
+   "pdf_chars": 163943,
+   "missing_full": [],
+   "data_cores": 439,
+   "pdf_cores": 439,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-409.pdf": {
+   "prefectures": [
+    "山口県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 75,
+   "data_licenses": 75,
+   "pdf_chars": 23785,
+   "missing_full": [],
+   "data_cores": 75,
+   "pdf_cores": 75,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-410.pdf": {
+   "prefectures": [
+    "沖縄県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 404,
+   "data_licenses": 404,
+   "pdf_chars": 133102,
+   "missing_full": [],
+   "data_cores": 387,
+   "pdf_cores": 387,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-411.pdf": {
+   "prefectures": [
+    "沖縄県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 5,
+   "data_licenses": 5,
+   "pdf_chars": 1301,
+   "missing_full": [],
+   "data_cores": 5,
+   "pdf_cores": 5,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-412.pdf": {
+   "prefectures": [
+    "兵庫県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 202,
+   "data_licenses": 202,
+   "pdf_chars": 134292,
+   "missing_full": [],
+   "data_cores": 202,
+   "pdf_cores": 200,
+   "missing_in_pdf": [
+    "共第61-1号",
+    "共第61-2号"
+   ],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-413.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 31,
+   "data_licenses": 31,
+   "pdf_chars": 16251,
+   "missing_full": [],
+   "data_cores": 26,
+   "pdf_cores": 27,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "共第5号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-414.pdf": {
+   "prefectures": [
+    "京都府"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 27,
+   "data_licenses": 27,
+   "pdf_chars": 28251,
+   "missing_full": [],
+   "data_cores": 27,
+   "pdf_cores": 27,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-415.pdf": {
+   "prefectures": [
+    "京都府"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 45,
+   "data_licenses": 45,
+   "pdf_chars": 11745,
+   "missing_full": [],
+   "data_cores": 45,
+   "pdf_cores": 45,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-419.pdf": {
+   "prefectures": [
+    "愛知県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 156,
+   "data_licenses": 156,
+   "pdf_chars": 36146,
+   "missing_full": [],
+   "data_cores": 156,
+   "pdf_cores": 156,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-420.pdf": {
+   "prefectures": [
+    "愛知県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 96,
+   "data_licenses": 96,
+   "pdf_chars": 31956,
+   "missing_full": [],
+   "data_cores": 96,
+   "pdf_cores": 96,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-423.pdf": {
+   "prefectures": [
+    "石川県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 56,
+   "data_licenses": 56,
+   "pdf_chars": 14620,
+   "missing_full": [],
+   "data_cores": 56,
+   "pdf_cores": 56,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-424.pdf": {
+   "prefectures": [
+    "石川県"
+   ],
+   "types": [
+    "共同"
+   ],
+   "data_records": 34,
+   "data_licenses": 34,
+   "pdf_chars": 27605,
+   "missing_full": [],
+   "data_cores": 34,
+   "pdf_cores": 34,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-425.pdf": {
+   "prefectures": [
+    "石川県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 55,
+   "data_licenses": 55,
+   "pdf_chars": 13990,
+   "missing_full": [],
+   "data_cores": 55,
+   "pdf_cores": 55,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-428.pdf": {
+   "prefectures": [
+    "大分県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 156,
+   "data_licenses": 156,
+   "error": "download failed"
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-432.pdf": {
+   "prefectures": [
+    "島根県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 28,
+   "data_licenses": 28,
+   "pdf_chars": 9243,
+   "missing_full": [
+    "定第51号",
+    "定第52号",
+    "定第53号",
+    "定第54号",
+    "定第55号",
+    "定第56号",
+    "定第57号",
+    "定第58号"
+   ],
+   "data_cores": 28,
+   "pdf_cores": 20,
+   "missing_in_pdf": [
+    "定第51号",
+    "定第52号",
+    "定第53号",
+    "定第54号",
+    "定第55号",
+    "定第56号",
+    "定第57号",
+    "定第58号"
+   ],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-434.pdf": {
+   "prefectures": [
+    "宮城県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 452,
+   "data_licenses": 452,
+   "pdf_chars": 151029,
+   "missing_full": [],
+   "data_cores": 452,
+   "pdf_cores": 452,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-436.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 204,
+   "data_licenses": 204,
+   "pdf_chars": 41811,
+   "missing_full": [],
+   "data_cores": 49,
+   "pdf_cores": 49,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-437.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 25,
+   "data_licenses": 25,
+   "pdf_chars": 6986,
+   "missing_full": [],
+   "data_cores": 8,
+   "pdf_cores": 8,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-438.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 97,
+   "data_licenses": 97,
+   "pdf_chars": 35648,
+   "missing_full": [
+    "乙さけ定第1号",
+    "乙さけ定第2号",
+    "乙さけ定第3号",
+    "乙さけ定第4号"
+   ],
+   "data_cores": 23,
+   "pdf_cores": 38,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "定第24号",
+    "定第25号",
+    "定第26号",
+    "定第27号",
+    "定第28号",
+    "定第29号",
+    "定第30号",
+    "定第31号",
+    "定第32号",
+    "定第33号",
+    "定第34号",
+    "定第35号",
+    "定第36号",
+    "定第37号",
+    "定第38号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-439.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 94,
+   "data_licenses": 94,
+   "pdf_chars": 11303,
+   "missing_full": [
+    "函いか・さけ定第1号",
+    "函いか・さけ定第2号",
+    "函いか・ぶり・さけ定第1号",
+    "函いか・ぶり・さけ定第2号",
+    "函いか・ぶり・さけ定第3号",
+    "函いか・ぶり・さけ定第4号",
+    "函さけ・いか定第10号",
+    "函さけ・いか定第11号",
+    "函さけ・いか定第12号",
+    "函さけ・いか定第13号",
+    "函さけ・いか定第14号",
+    "函さけ・いか定第15号",
+    "函さけ・いか定第16号",
+    "函さけ・いか定第17号",
+    "函さけ・いか定第18号",
+    "函さけ・いか定第1号",
+    "函さけ・いか定第2号",
+    "函さけ・いか定第3号",
+    "函さけ・いか定第4号",
+    "函さけ・いか定第5号",
+    "函さけ・いか定第6号",
+    "函さけ・いか定第7号",
+    "函さけ・いか定第8号",
+    "函さけ・いか定第9号",
+    "函さけ定第10号",
+    "函さけ定第11号",
+    "函さけ定第12号",
+    "函さけ定第13号",
+    "函さけ定第7号",
+    "函さけ定第8号",
+    "函さけ定第9号",
+    "北斗さけ・いわし定第10号",
+    "北斗さけ・いわし定第11号",
+    "北斗さけ・いわし定第12号",
+    "北斗さけ・いわし定第13号",
+    "北斗さけ・いわし定第14号",
+    "北斗さけ・いわし定第15号",
+    "北斗さけ・いわし定第16号",
+    "北斗さけ・いわし定第17号",
+    "北斗さけ・いわし定第18号",
+    "北斗さけ・いわし定第19号",
+    "北斗さけ・いわし定第1号",
+    "北斗さけ・いわし定第20号",
+    "北斗さけ・いわし定第21号",
+    "北斗さけ・いわし定第22号",
+    "北斗さけ・いわし定第23号",
+    "北斗さけ・いわし定第24号",
+    "北斗さけ・いわし定第25号",
+    "北斗さけ・いわし定第26号",
+    "北斗さけ・いわし定第27号",
+    "北斗さけ・いわし定第28号",
+    "北斗さけ・いわし定第29号",
+    "北斗さけ・いわし定第2号",
+    "北斗さけ・いわし定第30号",
+    "北斗さけ・いわし定第31号",
+    "北斗さけ・いわし定第32号",
+    "北斗さけ・いわし定第33号",
+    "北斗さけ・いわし定第34号",
+    "北斗さけ・いわし定第35号",
+    "北斗さけ・いわし定第36号",
+    "北斗さけ・いわし定第37号",
+    "北斗さけ・いわし定第38号",
+    "北斗さけ・いわし定第3号",
+    "北斗さけ・いわし定第4号",
+    "北斗さけ・いわし定第5号",
+    "北斗さけ・いわし定第6号",
+    "北斗さけ・いわし定第7号",
+    "北斗さけ・いわし定第8号",
+    "北斗さけ・いわし定第9号",
+    "木さけ・かれい定第2号",
+    "木さけ・かれい定第3号",
+    "森いか・いわし・さけ・すけとうだら定第11号",
+    "森いか・いわし・さけ・すけとうだら定第12号",
+    "知さけ・かれい定第1号",
+    "知さけ・かれい定第2号",
+    "福さけ・かれい定第1号",
+    "福さけ・かれい定第2号",
+    "鹿さけ・いか定第2号"
+   ],
+   "data_cores": 38,
+   "pdf_cores": 8,
+   "missing_in_pdf": [
+    "定第10号",
+    "定第11号",
+    "定第12号",
+    "定第13号",
+    "定第14号",
+    "定第15号",
+    "定第16号",
+    "定第17号",
+    "定第18号",
+    "定第19号",
+    "定第20号",
+    "定第21号",
+    "定第22号",
+    "定第23号",
+    "定第24号",
+    "定第25号",
+    "定第26号",
+    "定第27号",
+    "定第28号",
+    "定第29号",
+    "定第30号",
+    "定第31号",
+    "定第32号",
+    "定第33号",
+    "定第34号",
+    "定第35号",
+    "定第36号",
+    "定第37号",
+    "定第38号",
+    "定第9号"
+   ],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-440.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 84,
+   "data_licenses": 84,
+   "pdf_chars": 18857,
+   "missing_full": [
+    "伊さけ定第4号",
+    "伊さけ定第5号",
+    "伊さけ定第6号",
+    "伊さけ定第7号",
+    "伊さけ定第8号",
+    "室さけ定第1号",
+    "登さけ定第1号",
+    "登さけ定第2号",
+    "白老さけ定第1号",
+    "白老さけ定第2号",
+    "白老さけ定第3号",
+    "白老さけ定第4号",
+    "白老さけ定第5号",
+    "白老さけ定第6号",
+    "白老さけ定第7号",
+    "白老さけ定第8号",
+    "苫小さけ定第1号",
+    "苫小さけ定第2号",
+    "苫小さけ定第3号",
+    "苫小さけ定第4号",
+    "苫小さけ定第5号",
+    "豊浦さけ・いわし定第1号",
+    "豊浦さけ・いわし定第2号",
+    "鵡さけ定第1号",
+    "鵡さけ定第2号",
+    "鵡さけ定第3号"
+   ],
+   "data_cores": 17,
+   "pdf_cores": 17,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-441.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 57,
+   "data_licenses": 57,
+   "pdf_chars": 21133,
+   "missing_full": [],
+   "data_cores": 10,
+   "pdf_cores": 10,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-442.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 168,
+   "data_licenses": 168,
+   "pdf_chars": 45233,
+   "missing_full": [],
+   "data_cores": 48,
+   "pdf_cores": 48,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-443.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 254,
+   "data_licenses": 253,
+   "pdf_chars": 66043,
+   "missing_full": [],
+   "data_cores": 36,
+   "pdf_cores": 36,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-444.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 49,
+   "data_licenses": 49,
+   "pdf_chars": 15183,
+   "missing_full": [],
+   "data_cores": 21,
+   "pdf_cores": 21,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-445.pdf": {
+   "prefectures": [
+    "北海道"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 17,
+   "data_licenses": 17,
+   "pdf_chars": 5710,
+   "missing_full": [],
+   "data_cores": 5,
+   "pdf_cores": 5,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-446.pdf": {
+   "prefectures": [
+    "富山県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 26,
+   "data_licenses": 26,
+   "pdf_chars": 10099,
+   "missing_full": [],
+   "data_cores": 26,
+   "pdf_cores": 26,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-447.pdf": {
+   "prefectures": [
+    "香川県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 214,
+   "data_licenses": 214,
+   "pdf_chars": 129587,
+   "missing_full": [],
+   "data_cores": 214,
+   "pdf_cores": 215,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "区第68号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-451.pdf": {
+   "prefectures": [
+    "長崎県"
+   ],
+   "types": [
+    "区画"
+   ],
+   "data_records": 1316,
+   "data_licenses": 1316,
+   "pdf_chars": 609668,
+   "missing_full": [],
+   "data_cores": 588,
+   "pdf_cores": 589,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "共第25号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-452.pdf": {
+   "prefectures": [
+    "長崎県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 58,
+   "data_licenses": 58,
+   "pdf_chars": 18498,
+   "missing_full": [
+    "北定第7号"
+   ],
+   "data_cores": 37,
+   "pdf_cores": 37,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-454.pdf": {
+   "prefectures": [
+    "岩手県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 78,
+   "data_licenses": 78,
+   "pdf_chars": 36871,
+   "missing_full": [],
+   "data_cores": 78,
+   "pdf_cores": 78,
+   "missing_in_pdf": [],
+   "extra_in_pdf": []
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-456.pdf": {
+   "prefectures": [
+    "高知県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 34,
+   "data_licenses": 34,
+   "pdf_chars": 13615,
+   "missing_full": [
+    "定第1001号",
+    "定第1002号",
+    "定第1003号",
+    "定第1004号",
+    "定第1005号",
+    "定第1006号",
+    "定第1007号",
+    "定第1008号",
+    "定第1009号",
+    "定第1010号",
+    "定第1011号",
+    "定第1012号",
+    "定第1013号",
+    "定第1014号",
+    "定第1015号",
+    "定第1016号",
+    "定第1017号",
+    "定第1018号",
+    "定第1019号",
+    "定第1020号",
+    "定第1021号",
+    "定第1022号",
+    "定第1023号",
+    "定第1024号",
+    "定第1025号",
+    "定第1026号",
+    "定第1027号",
+    "定第1028号",
+    "定第1029号",
+    "定第1030号",
+    "定第1031号",
+    "定第1032号",
+    "定第1033号",
+    "定第1034号"
+   ],
+   "data_cores": 34,
+   "pdf_cores": 40,
+   "missing_in_pdf": [],
+   "extra_in_pdf": [
+    "共第2509号",
+    "共第2518号",
+    "共第2525号",
+    "共第2527号",
+    "共第2587号",
+    "共第2592号"
+   ]
+  },
+  "https://www.jfa.maff.go.jp/j/enoki/attach/pdf/gyogyouken_jouhou3-8.pdf": {
+   "prefectures": [
+    "山形県"
+   ],
+   "types": [
+    "定置"
+   ],
+   "data_records": 1,
+   "data_licenses": 1,
+   "error": "download failed"
+  }
+ },
+ "no_source": [
+  {
+   "prefecture": "三重県",
+   "right_type": "区画",
+   "license_no": "区第500号",
+   "data_year": "2026"
+  }
+ ]
+}
