@@ -38,8 +38,8 @@ MSIL_SUBSCRIPTION_KEY=<キー> python3 tools/fetch_wakayama.py
 
 ## PMTiles版（2026-12-11追加）
 
-- `app/pmtiles.html` — 地図表示をPMTiles（`app/data/gyogyoken.pmtiles`、z4–12、6,194タイル、約15MB）で行う版。検索は従来どおり都道府県別GeoJSONを使う
-- 生成は `tools/build_pmtiles.py`（shapely + mapbox-vector-tile + pmtiles）。tippecanoeが使える環境ではそちらへの置換が望ましい
+- `app/pmtiles.html` — 地図表示をPMTiles（`app/data/gyogyoken.pmtiles`、z4–12、6,194タイル、約13MB）で行う版。検索は従来どおり都道府県別GeoJSONを使う
+- 生成はtippecanoe（`tippecanoe -o app/data/gyogyoken.pmtiles -l rights -Z4 -z12 --drop-densest-as-needed --extend-zooms-if-still-dropping -x bbox --force app/data/japan.geojson`）。`tools/build_pmtiles.py`はtippecanoeがない環境向けの代替実装
 - 収録は14,135件。和歌山県 和共第22号は元図形が退化（面積0）しておりタイルに含まれない
 - PMTilesはバイナリのためGitHub MCP経由ではpushできない。リポジトリへはReleaseアセットとして置くか、通常のgitで追加すること
 - 配信サーバーはHTTP Rangeリクエスト対応が必要（GitHub Pages・Cloudflare Pages等は対応）
