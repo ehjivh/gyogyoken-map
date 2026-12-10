@@ -1,0 +1,255 @@
+{
+ "metadata": {
+  "source": "海洋状況表示システム（海しる）API",
+  "fetched_at": "2026-12-10T14:51:02.179193+00:00",
+  "geometry_accuracy": "概略（簡略化許容差 約20m）"
+ },
+ "prefectures": [
+  {
+   "prefecture": "農林水産大臣（有明海）",
+   "code": "00",
+   "count": 12,
+   "bytes": 12256
+  },
+  {
+   "prefecture": "北海道",
+   "code": "01",
+   "count": 1642,
+   "bytes": 2493573
+  },
+  {
+   "prefecture": "青森県",
+   "code": "02",
+   "count": 213,
+   "bytes": 376724
+  },
+  {
+   "prefecture": "岩手県",
+   "code": "03",
+   "count": 306,
+   "bytes": 1000778
+  },
+  {
+   "prefecture": "宮城県",
+   "code": "04",
+   "count": 603,
+   "bytes": 3296805
+  },
+  {
+   "prefecture": "秋田県",
+   "code": "05",
+   "count": 46,
+   "bytes": 104846
+  },
+  {
+   "prefecture": "山形県",
+   "code": "06",
+   "count": 5,
+   "bytes": 27048
+  },
+  {
+   "prefecture": "福島県",
+   "code": "07",
+   "count": 33,
+   "bytes": 62954
+  },
+  {
+   "prefecture": "茨城県",
+   "code": "08",
+   "count": 16,
+   "bytes": 33614
+  },
+  {
+   "prefecture": "千葉県",
+   "code": "12",
+   "count": 107,
+   "bytes": 201994
+  },
+  {
+   "prefecture": "東京都",
+   "code": "13",
+   "count": 40,
+   "bytes": 80810
+  },
+  {
+   "prefecture": "神奈川県",
+   "code": "14",
+   "count": 98,
+   "bytes": 109498
+  },
+  {
+   "prefecture": "新潟県",
+   "code": "15",
+   "count": 131,
+   "bytes": 268297
+  },
+  {
+   "prefecture": "富山県",
+   "code": "16",
+   "count": 112,
+   "bytes": 91981
+  },
+  {
+   "prefecture": "石川県",
+   "code": "17",
+   "count": 145,
+   "bytes": 211454
+  },
+  {
+   "prefecture": "福井県",
+   "code": "18",
+   "count": 151,
+   "bytes": 195326
+  },
+  {
+   "prefecture": "静岡県",
+   "code": "22",
+   "count": 104,
+   "bytes": 226063
+  },
+  {
+   "prefecture": "愛知県",
+   "code": "23",
+   "count": 252,
+   "bytes": 224195
+  },
+  {
+   "prefecture": "三重県",
+   "code": "24",
+   "count": 1016,
+   "bytes": 1053440
+  },
+  {
+   "prefecture": "京都府",
+   "code": "26",
+   "count": 99,
+   "bytes": 132883
+  },
+  {
+   "prefecture": "大阪府",
+   "code": "27",
+   "count": 80,
+   "bytes": 64578
+  },
+  {
+   "prefecture": "兵庫県",
+   "code": "28",
+   "count": 356,
+   "bytes": 465816
+  },
+  {
+   "prefecture": "和歌山県",
+   "code": "30",
+   "count": 263,
+   "bytes": 279636
+  },
+  {
+   "prefecture": "鳥取県",
+   "code": "31",
+   "count": 21,
+   "bytes": 36215
+  },
+  {
+   "prefecture": "島根県",
+   "code": "32",
+   "count": 263,
+   "bytes": 588271
+  },
+  {
+   "prefecture": "岡山県",
+   "code": "33",
+   "count": 322,
+   "bytes": 380311
+  },
+  {
+   "prefecture": "広島県",
+   "code": "34",
+   "count": 896,
+   "bytes": 1001724
+  },
+  {
+   "prefecture": "山口県",
+   "code": "35",
+   "count": 221,
+   "bytes": 522181
+  },
+  {
+   "prefecture": "徳島県",
+   "code": "36",
+   "count": 294,
+   "bytes": 561721
+  },
+  {
+   "prefecture": "香川県",
+   "code": "37",
+   "count": 462,
+   "bytes": 905159
+  },
+  {
+   "prefecture": "愛媛県",
+   "code": "38",
+   "count": 789,
+   "bytes": 1448699
+  },
+  {
+   "prefecture": "高知県",
+   "code": "39",
+   "count": 829,
+   "bytes": 895632
+  },
+  {
+   "prefecture": "福岡県",
+   "code": "40",
+   "count": 179,
+   "bytes": 195534
+  },
+  {
+   "prefecture": "佐賀県",
+   "code": "41",
+   "count": 608,
+   "bytes": 462493
+  },
+  {
+   "prefecture": "長崎県",
+   "code": "42",
+   "count": 1580,
+   "bytes": 1708240
+  },
+  {
+   "prefecture": "熊本県",
+   "code": "43",
+   "count": 441,
+   "bytes": 482032
+  },
+  {
+   "prefecture": "大分県",
+   "code": "44",
+   "count": 236,
+   "bytes": 303895
+  },
+  {
+   "prefecture": "宮崎県",
+   "code": "45",
+   "count": 76,
+   "bytes": 123688
+  },
+  {
+   "prefecture": "鹿児島県",
+   "code": "46",
+   "count": 653,
+   "bytes": 1142460
+  },
+  {
+   "prefecture": "沖縄県",
+   "code": "47",
+   "count": 436,
+   "bytes": 601823
+  }
+ ],
+ "overview_parts": [
+  "japan-overview-1.geojson",
+  "japan-overview-2.geojson",
+  "japan-overview-3.geojson",
+  "japan-overview-4.geojson"
+ ]
+}

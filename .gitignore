@@ -1,0 +1,4 @@
+app/data/japan.geojson
+*.pdf
+*.zip
+__pycache__/
