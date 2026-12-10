@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全国 漁業権マップ（PMTiles版・試作）</title>
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/pmtiles@3.2.0/dist/pmtiles.js"></script>
+<style>
+  html,body{margin:0;height:100%;font-family:system-ui,sans-serif}
+  #app{display:flex;height:100%}
+  #side{width:340px;max-width:88vw;overflow-y:auto;padding:12px;box-sizing:border-box;background:#fff}
+  #map{flex:1}
+  h1{font-size:17px;margin:0 0 4px}
+  .sub{font-size:12px;color:#555;margin-bottom:10px}
+  .warn{font-size:12px;background:#fff8e1;border:1px solid #e0c36a;border-radius:6px;padding:8px;margin:10px 0}
+  label.chk{display:inline-block;margin-right:10px;font-size:14px}
+  .sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:4px}
+  #q{width:100%;padding:8px;box-sizing:border-box;margin:10px 0 6px;font-size:14px}
+  #count{font-size:12px;color:#555}
+  .card{border:1px solid #ddd;border-radius:8px;padding:9px;margin:8px 0}
+  .tag{font-size:11px;color:#fff;border-radius:3px;padding:1px 6px;margin-right:6px}
+  .meta{font-size:12px;color:#444;margin-top:4px;line-height:1.55;word-break:break-all}
+  #point{font-size:13px;background:#eef4fb;border-radius:6px;padding:8px;display:none;margin:8px 0}
+  @media(max-width:700px){#app{flex-direction:column}#side{width:100%;height:46%}#map{height:54%}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="side">
+    <h1>全国 漁業権マップ（PMTiles版）</h1>
+    <div class="sub">共同・区画・定置漁業権14,135件。地図表示はPMTiles、検索は都道府県別データを使う。</div>
+    <div>
+      <label class="chk"><input type="checkbox" data-kind="共同" checked><span class="sw" style="background:#2b7bbb"></span>共同</label>
+      <label class="chk"><input type="checkbox" data-kind="区画" checked><span class="sw" style="background:#e07b39"></span>区画</label>
+      <label class="chk"><input type="checkbox" data-kind="定置" checked><span class="sw" style="background:#3d9970"></span>定置</label>
+    </div>
+    <select id="pref" style="width:100%;padding:8px;margin-top:10px"><option value="">都道府県を選んで検索</option></select>
+    <input id="q" type="search" placeholder="免許番号・地先・対象（都道府県選択後）">
+    <div id="count"></div>
+    <div id="point"></div>
+    <div class="warn">区域は概略である。漁業権区域内かどうかだけで遊漁・採捕の可否は決まらない。詳細・最新情報は所管都道府県の担当部署へ確認すること。地点判定は表示中のタイル（ズーム12まで）に基づくため、拡大してから判定すること。</div>
+    <div id="list"></div>
+    <div class="sub">出典: 海洋状況表示システム（海しる）APIを利用して取得した情報をもとに作成。内容は海上保安庁によって保証されたものではない。背景: 国土地理院 淡色地図。</div>
+  </div>
+  <div id="map"></div>
+</div>
+<script>
+const COLORS = {"共同":"#2b7bbb","区画":"#e07b39","定置":"#3d9970"};
+let DATA = null, marker = null;
+
+const protocol = new pmtiles.Protocol();
+maplibregl.addProtocol("pmtiles", protocol.tile);
+
+const map = new maplibregl.Map({
+  container: "map",
+  center: [137.5, 37.5], zoom: 5,
+  style: {version: 8,
+    sources: {
+      gsi: {type: "raster",
+        tiles: ["https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png"],
+        tileSize: 256, maxzoom: 18, attribution: "国土地理院"},
+      rights: {type: "vector", url: "pmtiles://data/gyogyoken.pmtiles"}
+    },
+    layers: [{id: "gsi", type: "raster", source: "gsi"}]}
+});
+map.addControl(new maplibregl.NavigationControl());
+map.addControl(new maplibregl.GeolocateControl({trackUserLocation: true}));
+map.addControl(new maplibregl.ScaleControl());
+
+function esc(s){return String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function card(p){
+  return `<div class="card">
+    <span class="tag" style="background:${COLORS[p.right_type]}">${esc(p.right_type)}</span><b>${esc(p.prefecture || "")} ${esc(p.license_no)}</b>
+    <div class="meta">${esc(p.location)}<br>${esc(p.fishery || "")}
+    ${p.season ? "<br>時期: " + esc(p.season) : ""}
+    <br>存続期間: ${esc(p.validity)}${p.area_ha != null ? "／面積 " + esc(p.area_ha) + " ha" : ""}
+    ${p.remarks ? "<br>備考: " + esc(p.remarks) : ""}
+    ${p.source_url ? `<br><a href="${esc(p.source_url)}" target="_blank" rel="noopener">出典（水産庁・都道府県漁業権情報）</a>` : ""}
+    </div></div>`;
+}
+function renderCards(propsList){
+  document.getElementById("count").textContent = propsList.length + "件";
+  document.getElementById("list").innerHTML = propsList.slice(0, 200).map(card).join("") +
+    (propsList.length > 200 ? `<div class="sub">先頭200件のみ表示。検索で絞り込むこと。</div>` : "");
+}
+function applyKindFilter(){
+  const kinds = [...document.querySelectorAll("input[data-kind]:checked")].map(e => e.dataset.kind);
+  for (const kind of Object.keys(COLORS)){
+    const vis = kinds.includes(kind) ? "visible" : "none";
+    map.setLayoutProperty("fill-" + kind, "visibility", vis);
+    map.setLayoutProperty("line-" + kind, "visibility", vis);
+  }
+}
+
+map.on("load", async () => {
+  for (const [kind, color] of Object.entries(COLORS)){
+    map.addLayer({id: "fill-" + kind, type: "fill", source: "rights",
+      "source-layer": "rights",
+      filter: ["==", ["get", "right_type"], kind],
+      paint: {"fill-color": color, "fill-opacity": 0.28}});
+    map.addLayer({id: "line-" + kind, type: "line", source: "rights",
+      "source-layer": "rights",
+      filter: ["==", ["get", "right_type"], kind],
+      paint: {"line-color": color, "line-width": 1.4}});
+  }
+  document.querySelectorAll("input[data-kind]").forEach(e => e.onchange = applyKindFilter);
+
+  const INDEX = await (await fetch("data/index.json")).json();
+  const sel = document.getElementById("pref");
+  INDEX.prefectures.forEach(p => { const o = document.createElement("option");
+    o.value = p.prefecture; o.textContent = `${p.prefecture}（${p.count}件）`;
+    o.dataset.code = p.code; sel.appendChild(o); });
+  sel.onchange = async () => {
+    const code = sel.selectedOptions[0].dataset.code;
+    if (!code){ DATA = null; renderCards([]); return; }
+    DATA = await (await fetch(`data/pref/${code}.geojson`)).json();
+    let b = [180, 90, -180, -90];
+    DATA.features.forEach(f => { const bb = f.properties.bbox;
+      if (bb){ b[0]=Math.min(b[0],bb[0]); b[1]=Math.min(b[1],bb[1]);
+               b[2]=Math.max(b[2],bb[2]); b[3]=Math.max(b[3],bb[3]); }});
+    map.fitBounds([[b[0],b[1]],[b[2],b[3]]], {padding: 30});
+    renderCards(DATA.features.map(f => f.properties));
+  };
+  document.getElementById("q").oninput = e => {
+    if (!DATA) return;
+    const q = e.target.value.trim();
+    renderCards(DATA.features.filter(f =>
+      !q || JSON.stringify(f.properties).includes(q)).map(f => f.properties));
+  };
+
+  map.on("click", e => {
+    const pt = [e.lngLat.lng, e.lngLat.lat];
+    if (marker) marker.remove();
+    marker = new maplibregl.Marker().setLngLat(pt).addTo(map);
+    const layers = Object.keys(COLORS).map(k => "fill-" + k)
+      .filter(id => map.getLayoutProperty(id, "visibility") !== "none");
+    const feats = map.queryRenderedFeatures(e.point, {layers});
+    const seen = new Set(), hits = [];
+    for (const f of feats){
+      const key = f.properties.prefecture + "|" + f.properties.license_no;
+      if (!seen.has(key)){ seen.add(key); hits.push(f.properties); }
+    }
+    hits.sort((a, b) => (a.area_ha ?? 1e9) - (b.area_ha ?? 1e9));
+    const box = document.getElementById("point");
+    box.style.display = "block";
+    box.innerHTML = `<b>地点 ${pt[1].toFixed(5)}, ${pt[0].toFixed(5)}</b><br>` +
+      (hits.length ? `この地点を含む漁業権 ${hits.length}件（面積の小さい順）`
+                   : "表示中の漁業権区域には含まれていない（区域外でも採捕・漁業が自由とは限らない）");
+    if (hits.length) renderCards(hits);
+  });
+});
+</script>
+</body>
+</html>
