@@ -40,6 +40,7 @@
     <select id="pref" style="width:100%;padding:8px;margin-top:10px"><option value="">都道府県を選んで検索</option></select>
     <input id="q" type="search" placeholder="免許番号・地先・対象（都道府県選択後）">
     <div id="count"></div>
+    <div id="pmerror" class="warn" style="display:none;background:#fdecea;border-color:#e5a3a3"></div>
     <div id="point"></div>
     <div class="warn">区域は概略である。漁業権区域内かどうかだけで遊漁・採捕の可否は決まらない。詳細・最新情報は所管都道府県の担当部署へ確認すること。地点判定は表示中のタイル（ズーム12まで）に基づくため、拡大してから判定すること。</div>
     <div id="list"></div>
@@ -69,6 +70,24 @@ const map = new maplibregl.Map({
 map.addControl(new maplibregl.NavigationControl());
 map.addControl(new maplibregl.GeolocateControl({trackUserLocation: true}));
 map.addControl(new maplibregl.ScaleControl());
+// PMTiles読み込み失敗の検出（Range非対応サーバーや本体未配置では無言で空になるため）
+function showPmError(msg){
+  const el = document.getElementById("pmerror");
+  el.textContent = msg;
+  el.style.display = "block";
+}
+fetch("data/gyogyoken.pmtiles", {headers: {Range: "bytes=0-126"}})
+  .then(r => {
+    if (r.status === 404) showPmError("漁業権データ（gyogyoken.pmtiles）が見つからない。ファイルが配置されているか確認すること。");
+    else if (r.status === 200) showPmError("このサーバーはHTTP Rangeリクエストに対応していないため、漁業権区域を表示できない。Range対応の静的ホスティング（GitHub Pages・Cloudflare Pages等）で配信すること。");
+    else if (!r.ok && r.status !== 206) showPmError("漁業権データの読み込みに失敗した（HTTP " + r.status + "）。");
+  })
+  .catch(() => showPmError("漁業権データの読み込みに失敗した。ネットワーク接続とファイル配置を確認すること。"));
+map.on("error", e => {
+  if (e && e.sourceId === "rights")
+    showPmError("漁業権タイルの読み込みに失敗した。Range対応サーバーで配信されているか確認すること。");
+});
+
 
 document.head.insertAdjacentHTML("beforeend", "<style>" + SPECIES_CSS + "</style>");
 function esc(s){return String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
