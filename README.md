@@ -43,3 +43,9 @@ MSIL_SUBSCRIPTION_KEY=<キー> python3 tools/fetch_wakayama.py
 - 収録は14,135件。和歌山県 和共第22号は元図形が退化（面積0）しておりタイルに含まれない
 - PMTilesはバイナリのためGitHub MCP経由ではpushできない。リポジトリへはReleaseアセットとして置くか、通常のgitで追加すること
 - 配信サーバーはHTTP Rangeリクエスト対応が必要（GitHub Pages・Cloudflare Pages等は対応）
+
+## ライセンス・出典
+
+- コードとドキュメント: MIT License（`LICENSE`）
+- データ（`app/data/`）: 海洋状況表示システム（海しる、情報提供元: 水産庁）の公共データ（PDL1.0、CC BY 4.0互換）を加工して作成。出典・加工明記・商用利用の注意は `NOTICE.md` を参照
+- 背景地図: 国土地理院 地理院タイル（淡色地図、PDL1.0）
