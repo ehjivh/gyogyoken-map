@@ -1,51 +1,102 @@
-# 和歌山県 漁業権マップ（試作）
+# gyogyoken-map（漁業権マップ）
 
-MapLibre GL JS 4.7.1による試作。仕様は `SPEC.md`。
+全国の海面漁業権（共同・区画・定置）の区域を地図で調べるための試作である。
+地図ライブラリは MapLibre GL JS、背景は国土地理院の淡色地図を使う。
+仕様と設計判断は `SPEC.md`、出典とライセンスは `NOTICE.md` を参照。
 
-## 構成
+区域は概略であり、区域の内外だけで遊漁・採捕の可否は決まらない。
+本マップは「釣れる／釣れない」「釣り禁止区域」といった法的結論を断定しない。
+詳細・最新情報は所管都道府県の担当部署へ確認すること。
 
-- `app/wakayama-fishery-map.html` — データ埋め込み済み単一ファイル版。そのままブラウザで開ける（背景タイルとMapLibre CDNのためネット接続が必要）
-- `app/index.html` + `app/data/wakayama.geojson` — 分離版。`app/` を静的サーバーで配信して使う
-- `tools/fetch_wakayama.py` — 海しるAPIから再取得してGeoJSONを更新する
+## できること
+
+- 全国14,136件（共同4,712・区画7,735・定置1,689、沿岸39都道府県＋
+  農林水産大臣免許・有明海12件）を種類別に色分け表示し、表示を切り替える
+- 地点クリック／タップで、その地点に重なる漁業権を全件列挙する
+- 都道府県、免許番号、漁場の位置、漁業の種類などで検索する
+- 免許番号・位置・漁業の種類・漁業時期・存続期間・面積・出典リンクを表示する
+
+## 画面
+
+`app/` を静的サーバーで配信して開く（例: `python3 -m http.server -d app`）。
+
+| ファイル | 内容 |
+|---|---|
+| `app/pmtiles.html` | 全国版（PMTiles）。表示はベクタータイル、検索は都道府県別GeoJSON |
+| `app/japan.html` | 全国版（GeoJSON）。初期表示は概観データ、都道府県選択で詳細を読み込む |
+| `app/index.html` | 和歌山県版（263件）。最初の試作 |
+
+PMTiles本体（`app/data/gyogyoken.pmtiles`、約13MB、z4–12）はバイナリのため
+リポジトリに未収録である。通常のgitで追加するかReleaseアセットに置くこと。
+配信サーバーはHTTP Rangeリクエスト対応が必要（GitHub Pages・Cloudflare Pages等は対応）。
+PMTiles収録は14,135件で、和歌山県 和共第22号は元図形が退化（面積0）のため含まれない。
 
 ## データ
 
-- 出典: 海洋状況表示システム（海しる）API、2026-12-10取得、データ年度2024
-- 和歌山県分263件（共同129・区画124・定置10）。共同は免許番号の重複が1件ある（同一番号の複数図形）
-- 存続期間: 共同は2023/09/01–2033/08/31、区画・定置は2023/09/01–2028/08/31
-- 区域は概略。2026年3月31日免許予定の新規追加分（和区第619–622号等）は含まれていない
-- 取得には開発者ポータルで公式公開されている試用サブスクリプションキーを使用した。定常利用では個別キーの発行を受けること。キーはコードに保存していない
+- 出典: 海洋状況表示システム（海しる）API（情報提供元: 水産庁）、2026-12-10取得
+- データ年度は大半が2024、一部に2025・2026年の更新分を含む（計59件）
+- 存続期間は原則、共同が2023/09/01–2033/08/31、区画・定置が2023/09/01–2028/08/31
+- 区域は概略。免許後の新規追加分（例: 和歌山県 和区第619–622号）は含まれていない
+- 漁業権者名は海しるAPIの属性に含まれていないため未収録
+  （水産庁の一覧PDFには記載があり、補完は今後の課題）
+- 内水面（河川・湖沼）の漁業権は未収録
 
-## 再取得
+### 照合
+
+水産庁公開の免許一覧PDF151件と免許番号単位で照合済みである（`verify/REPORT.md`）。
+116件・9,637件分が完全一致し、9件・1,366件分はHTTP 403で未照合、
+不一致は欠落50件・余分47件で、大半はPDF更新時期の差と出典URLの対応ずれ
+（北海道定置）で説明できる。実データの欠落と断定できるものはなかった。
+
+## 再取得・再生成
+
+取得には海しるAPIのサブスクリプションキーが必要である。
+試用キーは開発者ポータルで公式公開されているが、予告なく停止・変更され得るため、
+定常利用では個別キーの発行を受けること。キーはコードに保存していない。
 
 ```sh
-MSIL_SUBSCRIPTION_KEY=<キー> python3 tools/fetch_wakayama.py
+# 全国全件を取得（app/data/japan.geojson、約22MB。リポジトリ未収録）
+MSIL_SUBSCRIPTION_KEY=<キー> python3 tools/fetch_national.py
+# 都道府県別＋概観データへ分割
+python3 tools/split_data.py
+# PMTilesを生成（tippecanoe）
+tippecanoe -o app/data/gyogyoken.pmtiles -l rights -Z4 -z12 \
+  --drop-densest-as-needed --extend-zooms-if-still-dropping \
+  -x bbox --force app/data/japan.geojson
+# 免許一覧との照合
+python3 tools/verify_counts.py
 ```
 
-## 未検証
+`tools/fetch_wakayama.py` は和歌山県分のみの取得用、
+`tools/build_pmtiles.py` はtippecanoeがない環境向けの代替実装である。
 
-- 実ブラウザでのタイル描画・現在地取得（JS構文とデータ整合は確認済み）
-- 水産庁の和歌山県漁業権情報一覧との件数突合
-- 漁業権者名は海しるAPIの属性に含まれていないため未収録
+## 構成
 
-## 全国版（2026-12-10追加）
-
-- `app/japan.html` — 全国版。初期表示は概観データ（強簡略化、表示専用）、都道府県を選ぶと `app/data/pref/<都道府県コード>.geojson` の詳細を読み込む
-- 全国14,136件（共同4,712・区画7,735・定置1,689）、沿岸39都道府県＋農林水産大臣免許（有明海）12件
-- データ年度は大半が2024、一部2025・2026年の更新分を含む
-- `tools/fetch_national.py` で全件再取得（`app/data/japan.geojson`、約22MB）、`tools/split_data.py` で都道府県別＋概観へ分割する
-- 概観データは約10MB（gzip約1.6MB）。本番ではPMTiles化が望ましい
-
-## PMTiles版（2026-12-11追加）
-
-- `app/pmtiles.html` — 地図表示をPMTiles（`app/data/gyogyoken.pmtiles`、z4–12、6,194タイル、約13MB）で行う版。検索は従来どおり都道府県別GeoJSONを使う
-- 生成はtippecanoe（`tippecanoe -o app/data/gyogyoken.pmtiles -l rights -Z4 -z12 --drop-densest-as-needed --extend-zooms-if-still-dropping -x bbox --force app/data/japan.geojson`）。`tools/build_pmtiles.py`はtippecanoeがない環境向けの代替実装
-- 収録は14,135件。和歌山県 和共第22号は元図形が退化（面積0）しておりタイルに含まれない
-- PMTilesはバイナリのためGitHub MCP経由ではpushできない。リポジトリへはReleaseアセットとして置くか、通常のgitで追加すること
-- 配信サーバーはHTTP Rangeリクエスト対応が必要（GitHub Pages・Cloudflare Pages等は対応）
+```
+app/            画面（HTML）とデータ（GeoJSON / PMTiles）
+tools/          取得・分割・タイル生成・照合スクリプト
+verify/         免許一覧との照合レポート（REPORT.md / report.json）
+SPEC.md         仕様案と設計判断
+NOTICE.md       出典・ライセンス表示
+LICENSE         MIT License（コード用）
+```
 
 ## ライセンス・出典
 
 - コードとドキュメント: MIT License（`LICENSE`）
-- データ（`app/data/`）: 海洋状況表示システム（海しる、情報提供元: 水産庁）の公共データ（PDL1.0、CC BY 4.0互換）を加工して作成。出典・加工明記・商用利用の注意は `NOTICE.md` を参照
+- データ（`app/data/`）: 海洋状況表示システム（海しる、情報提供元: 水産庁）の
+  公共データ（PDL1.0、CC BY 4.0互換）を加工して作成。
+  出典・加工明記・商用利用の注意は `NOTICE.md` を参照
 - 背景地図: 国土地理院 地理院タイル（淡色地図、PDL1.0）
+- 使用ライブラリ: MapLibre GL JS、pmtiles（いずれもBSD-3-Clause、CDN読み込み）
+
+このサービスは、海しるAPIを利用して取得した情報をもとに作成しているが、
+サービスの内容は海上保安庁によって保証されたものではない。
+
+## 未検証・今後の課題
+
+- 実ブラウザでの描画・現在地取得（JS構文とデータ整合は確認済み）
+- PMTiles本体のリポジトリ収録と公開ホスティング
+- 海しるAPI個別キーの取得、海しるAPI v3への移行
+- 照合で未取得だった一覧PDF9件の再取得、北海道定置の出典対応修正
+- 漁業権者名の補完、内水面の収録
