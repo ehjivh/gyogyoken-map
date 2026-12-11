@@ -26,6 +26,7 @@
   #point{font-size:13px;background:#eef4fb;border-radius:6px;padding:8px;display:none;margin:8px 0}
   @media(max-width:700px){#app{flex-direction:column}#side{width:100%;height:46%}#map{height:54%}}
 </style>
+<script src="species.js"></script>
 </head>
 <body>
 <div id="app">
@@ -65,6 +66,7 @@ map.addControl(new maplibregl.NavigationControl());
 map.addControl(new maplibregl.GeolocateControl({trackUserLocation: true}));
 map.addControl(new maplibregl.ScaleControl());
 
+document.head.insertAdjacentHTML("beforeend", "<style>" + SPECIES_CSS + "</style>");
 function esc(s){return String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
 function visibleKinds(){return [...document.querySelectorAll("input[data-kind]:checked")].map(e => e.dataset.kind);}
 function filtered(){
@@ -84,7 +86,7 @@ function card(f){
     <br>存続期間: ${esc(p.validity)}${p.area_ha != null ? "／面積 " + esc(p.area_ha) + " ha" : ""}
     ${p.remarks ? "<br>備考: " + esc(p.remarks) : ""}
     ${p.source_url ? `<br><a href="${esc(p.source_url)}" target="_blank" rel="noopener">出典（水産庁・都道府県漁業権情報）</a>` : ""}
-    </div></div>`;
+    </div>${speciesPanel(p)}</div>`;
 }
 function renderList(feats){
   document.getElementById("count").textContent = feats.length + "件表示中";
