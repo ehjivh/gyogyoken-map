@@ -1,6 +1,6 @@
-# 漁業権マップ　-Fishery Rights Map-
+# gyogyoken-map（漁業権マップ）
 
-全国の海面漁業権（共同・区画・定置）の区域を地図で調べるためのツールである。
+全国の海面漁業権（共同・区画・定置）の区域を地図で調べるための試作である。
 地図ライブラリは MapLibre GL JS、背景は国土地理院の淡色地図を使う。
 仕様と設計判断は `SPEC.md`、出典とライセンスは `NOTICE.md` を参照。
 
@@ -99,15 +99,14 @@ LICENSE         MIT License（コード用）
 
 ## 未検証・今後の課題
 
-- 実ブラウザでの描画・現在地取得（JS構文とデータ整合は確認済み）
-- PMTiles本体のリポジトリ収録と公開ホスティング
+- 現在地取得の実機確認（公開版の描画・背景切替・地点判定は実機確認済み）
 - 海しるAPI個別キーの取得、海しるAPI v3への移行
 - 照合で未取得だった一覧PDF9件の再取得、北海道定置の出典対応修正
 - 漁業権者名の補完、内水面の収録
 
 ---
 
-# Fishery Rights Map — English
+# gyogyoken-map (Fishery Rights Map) — English
 
 A prototype map for exploring Japan's sea-area fishery rights
 (common, demarcated, and fixed-gear rights). Built with MapLibre GL JS.
@@ -230,8 +229,8 @@ API, but its content is not guaranteed by the Japan Coast Guard.
 
 ## Unverified / future work
 
-- Rendering and geolocation in a real browser (JS syntax and data
-  consistency are verified)
+- Geolocation in a real browser (the published site's rendering,
+  basemap switching, and point lookup are verified on a real device)
 - Obtaining an individual Umishiru API key; migrating to API v3
 - Re-fetching the 9 license-list PDFs that returned HTTP 403; fixing the
   Hokkaido fixed-gear source correspondence
