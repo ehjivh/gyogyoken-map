@@ -1,6 +1,6 @@
-# gyogyoken-map（漁業権マップ）
+# 漁業権マップ　-Fishery Rights Map-
 
-全国の海面漁業権（共同・区画・定置）の区域を地図で調べるための試作である。
+全国の海面漁業権（共同・区画・定置）の区域を地図で調べるためのツールである。
 地図ライブラリは MapLibre GL JS、背景は国土地理院の淡色地図を使う。
 仕様と設計判断は `SPEC.md`、出典とライセンスは `NOTICE.md` を参照。
 
@@ -107,7 +107,7 @@ LICENSE         MIT License（コード用）
 
 ---
 
-# gyogyoken-map (Fishery Rights Map) — English
+# Fishery Rights Map — English
 
 A prototype map for exploring Japan's sea-area fishery rights
 (common, demarcated, and fixed-gear rights). Built with MapLibre GL JS.
