@@ -76,6 +76,8 @@ function parseFisherySpecies(fishery){
   }
   return {species, gears};
 }
+const SP_EN = typeof document !== "undefined" && document.documentElement.lang === "en";
+const SP_CAT_EN = {"貝":"Shellfish","ウニ・ナマコ":"Sea urchin / sea cucumber","タコ・イカ":"Octopus / squid","エビ・カニ":"Shrimp / crab","魚":"Fish","海藻":"Seaweed","その他":"Other"};
 function speciesPanel(p){
   const {species, gears} = parseFisherySpecies(p.fishery);
   const names = new Set(species.map(s => s.name));
@@ -90,24 +92,26 @@ function speciesPanel(p){
   }
   const order = ["貝","ウニ・ナマコ","タコ・イカ","エビ・カニ","魚","海藻","その他"];
   const today = new Date();
-  const dateLabel = `${today.getFullYear()}年${today.getMonth()+1}月${today.getDate()}日`;
-  let html = `<div class="sp-panel"><div class="sp-head">この区域で採捕できない生物<span class="sp-date">判定日 ${dateLabel}</span></div>`;
+  const dateLabel = SP_EN ? today.toISOString().slice(0,10) : `${today.getFullYear()}年${today.getMonth()+1}月${today.getDate()}日`;
+  let html = `<div class="sp-panel"><div class="sp-head">${SP_EN ? "Species that may not be taken here" : "この区域で採捕できない生物"}<span class="sp-date">${SP_EN ? "as of " : "判定日 "}${dateLabel}</span></div>`;
   for (const cat of order){
     if (!byCat[cat]) continue;
-    html += `<div class="sp-cat">${cat}<span class="sp-count">${byCat[cat].length}種</span></div><ul class="sp-list">`;
+    html += `<div class="sp-cat">${SP_EN ? SP_CAT_EN[cat] : cat}<span class="sp-count">${byCat[cat].length}${SP_EN ? "" : "種"}</span></div><ul class="sp-list">`;
     for (const s of byCat[cat]){
       const banned = NATIONAL_BAN.some(b => s.name.includes(b) || (b === "シラスウナギ" && s.name.includes("うなぎ")));
       const offSeason = !banned && s.season && s.season.inSeason === false;
-      const reason = banned ? "全国一律禁止" : offSeason ? "漁期外" : "漁業権の対象";
+      const reason = SP_EN ? (banned ? "Banned nationwide" : offSeason ? "Out of season" : "Covered by this right") : (banned ? "全国一律禁止" : offSeason ? "漁期外" : "漁業権の対象");
       const cls = banned ? "sp-tag-ban" : offSeason ? "sp-tag-off" : "sp-tag-right";
       const season = s.season && s.season.label && s.season.label !== "周年"
-        ? `<span class="sp-season">漁期 ${esc(s.season.label)}</span>` : "";
+        ? `<span class="sp-season">${SP_EN ? "season " : "漁期 "}${esc(s.season.label)}</span>` : "";
       html += `<li class="sp-row"><span class="sp-name">${esc(s.name)}${season}</span><span class="sp-tag ${cls}">${reason}</span></li>`;
     }
     html += `</ul>`;
   }
-  if (gears.length) html += `<div class="sp-note">記載のある漁法: ${esc([...new Set(gears)].join("、"))}</div>`;
-  html += `<div class="sp-note">上にない生物は、この漁業権の対象として記載がない。ただし都道府県漁業調整規則・海区漁業調整委員会指示・遊漁規則等で別途規制される場合があるため、「取れる」とは限らない。あわび・なまこ・シラスウナギは漁業法の特定水産動植物で、許可・漁業権等によらなければ全国で採捕できない。</div></div>`;
+  if (gears.length) html += `<div class="sp-note">${SP_EN ? "Recorded gear: " : "記載のある漁法: "}${esc([...new Set(gears)].join(SP_EN ? ", " : "、"))}</div>`;
+  html += SP_EN
+    ? `<div class="sp-note">Species not listed above are not recorded as targets of this right, but prefectural rules, sea-area fishery adjustment committee directives, and recreational fishing rules may still regulate them, so absence does not mean they may be taken. Abalone, sea cucumber, and glass eel are designated species under the Fisheries Act and may not be taken anywhere in Japan except under a license or fishery right. Species names are shown in Japanese as recorded.</div></div>`
+    : `<div class="sp-note">上にない生物は、この漁業権の対象として記載がない。ただし都道府県漁業調整規則・海区漁業調整委員会指示・遊漁規則等で別途規制される場合があるため、「取れる」とは限らない。あわび・なまこ・シラスウナギは漁業法の特定水産動植物で、許可・漁業権等によらなければ全国で採捕できない。</div></div>`;
   return html;
 }
 const SPECIES_CSS = `

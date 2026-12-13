@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan Fishery Rights Map (PMTiles)</title>
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/pmtiles@3.2.0/dist/pmtiles.js"></script>
+<style>
+  html,body{margin:0;height:100%;font-family:system-ui,sans-serif}
+  #app{display:flex;height:100%}
+  #side{width:340px;max-width:88vw;overflow-y:auto;padding:12px;box-sizing:border-box;background:#fff}
+  #map{flex:1}
+  h1{font-size:17px;margin:0 0 4px}
+  .sub{font-size:12px;color:#555;margin-bottom:10px}
+  .warn{font-size:12px;background:#fff8e1;border:1px solid #e0c36a;border-radius:6px;padding:8px;margin:10px 0}
+  label.chk{display:inline-block;margin-right:10px;font-size:14px}
+  .sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:4px}
+  #q{width:100%;padding:8px;box-sizing:border-box;margin:10px 0 6px;font-size:14px}
+  #count{font-size:12px;color:#555}
+  .card{border:1px solid #ddd;border-radius:8px;padding:9px;margin:8px 0}
+  .tag{font-size:11px;color:#fff;border-radius:3px;padding:1px 6px;margin-right:6px}
+  .meta{font-size:12px;color:#444;margin-top:4px;line-height:1.55;word-break:break-all}
+  #point{font-size:13px;background:#eef4fb;border-radius:6px;padding:8px;display:none;margin:8px 0}
+  @media(max-width:700px){#app{flex-direction:column}#side{width:100%;height:46%}#map{height:54%}}
+</style>
+<script src="species.js"></script>
+<script src="basemap.js"></script>
+</head>
+<body>
+<div id="app">
+  <div id="side">
+    <h1>Japan Fishery Rights Map</h1>
+    <div class="sub">14,135 common, demarcated, and fixed-gear fishery rights. Map tiles are PMTiles; search uses per-prefecture data. <a href="pmtiles.html">日本語版</a></div>
+    <div>
+      <label class="chk"><input type="checkbox" data-kind="共同" checked><span class="sw" style="background:#2b7bbb"></span>Common</label>
+      <label class="chk"><input type="checkbox" data-kind="区画" checked><span class="sw" style="background:#e07b39"></span>Demarcated</label>
+      <label class="chk"><input type="checkbox" data-kind="定置" checked><span class="sw" style="background:#3d9970"></span>Fixed-gear</label>
+    </div>
+    <select id="pref" style="width:100%;padding:8px;margin-top:10px"><option value="">Select a prefecture to search</option></select>
+    <input id="q" type="search" placeholder="License no. / location / species (after selecting a prefecture)">
+    <div id="count"></div>
+    <div id="pmerror" class="warn" style="display:none;background:#fdecea;border-color:#e5a3a3"></div>
+    <div id="point"></div>
+    <div class="warn">Areas are approximate. Whether recreational fishing or collection is allowed cannot be determined from these boundaries alone. For authoritative, up-to-date information, contact the responsible prefectural authority. Point lookup uses the rendered tiles (up to zoom 12), so zoom in first.</div>
+    <div id="list"></div>
+    <div class="sub">This service is built from information obtained through the Umishiru API, but its content is not guaranteed by the Japan Coast Guard. Source: Marine Situation Indication System (Umishiru; provider: Fisheries Agency of Japan), processed. <span id="basemap-credit">Basemap: GSI pale.</span></div>
+  </div>
+  <div id="map"></div>
+</div>
+<script>
+const COLORS = {"共同":"#2b7bbb","区画":"#e07b39","定置":"#3d9970"};
+let DATA = null, marker = null;
+
+const protocol = new pmtiles.Protocol();
+maplibregl.addProtocol("pmtiles", protocol.tile);
+
+const map = new maplibregl.Map({
+  container: "map",
+  center: [137.5, 37.5], zoom: 5,
+  style: {version: 8,
+    sources: {
+      gsi: {type: "raster",
+        tiles: ["https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png"],
+        tileSize: 256, maxzoom: 18, attribution: "GSI Japan"},
+      rights: {type: "vector", url: "pmtiles://data/gyogyoken.pmtiles"}
+    },
+    layers: [{id: "gsi", type: "raster", source: "gsi"}]}
+});
+map.addControl(new maplibregl.NavigationControl());
+map.addControl(new maplibregl.GeolocateControl({trackUserLocation: true}));
+map.addControl(new maplibregl.ScaleControl());
+initBasemap(map, document.getElementById("pref"));
+// PMTiles読み込み失敗の検出（Range非対応サーバーや本体未配置では無言で空になるため）
+function showPmError(msg){
+  const el = document.getElementById("pmerror");
+  el.textContent = msg;
+  el.style.display = "block";
+}
+fetch("data/gyogyoken.pmtiles", {headers: {Range: "bytes=0-126"}})
+  .then(r => {
+    if (r.status === 404) showPmError("Fishery-rights data (gyogyoken.pmtiles) not found. Check that the file is in place.");
+    else if (r.status === 200) showPmError("This server does not support HTTP Range requests, so the fishery-rights areas cannot be shown. Use Range-capable static hosting (GitHub Pages, Cloudflare Pages, etc.).");
+    else if (!r.ok && r.status !== 206) showPmError("Failed to load fishery-rights data (HTTP " + r.status + ").");
+  })
+  .catch(() => showPmError("Failed to load fishery-rights data. Check the network connection and file placement."));
+map.on("error", e => {
+  if (e && e.sourceId === "rights")
+    showPmError("Failed to load fishery-rights tiles. Check that the server supports HTTP Range requests.");
+});
+
+
+document.head.insertAdjacentHTML("beforeend", "<style>" + SPECIES_CSS + "</style>");
+function esc(s){return String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function card(p){
+  return `<div class="card">
+    <span class="tag" style="background:${COLORS[p.right_type]}">${esc({"共同":"Common","区画":"Demarcated","定置":"Fixed-gear"}[p.right_type] || p.right_type)}</span><b>${esc(p.prefecture || "")} ${esc(p.license_no)}</b>
+    <div class="meta">${esc(p.location)}<br>${esc(p.fishery || "")}
+    ${p.season ? "<br>Season: " + esc(p.season) : ""}
+    <br>Validity: ${esc(p.validity)}${p.area_ha != null ? " / Area " + esc(p.area_ha) + " ha" : ""}
+    ${p.remarks ? "<br>Remarks: " + esc(p.remarks) : ""}
+    ${p.source_url ? `<br><a href="${esc(p.source_url)}" target="_blank" rel="noopener">Source (Fisheries Agency / prefecture)</a>` : ""}
+    </div>${speciesPanel(p)}</div>`;
+}
+function renderCards(propsList){
+  document.getElementById("count").textContent = propsList.length + " rights";
+  document.getElementById("list").innerHTML = propsList.slice(0, 200).map(card).join("") +
+    (propsList.length > 200 ? `<div class="sub">Showing first 200 only. Use search to narrow down.</div>` : "");
+}
+function applyKindFilter(){
+  const kinds = [...document.querySelectorAll("input[data-kind]:checked")].map(e => e.dataset.kind);
+  for (const kind of Object.keys(COLORS)){
+    const vis = kinds.includes(kind) ? "visible" : "none";
+    map.setLayoutProperty("fill-" + kind, "visibility", vis);
+    map.setLayoutProperty("line-" + kind, "visibility", vis);
+  }
+}
+
+map.on("load", async () => {
+  for (const [kind, color] of Object.entries(COLORS)){
+    map.addLayer({id: "fill-" + kind, type: "fill", source: "rights",
+      "source-layer": "rights",
+      filter: ["==", ["get", "right_type"], kind],
+      paint: {"fill-color": color, "fill-opacity": 0.28}});
+    map.addLayer({id: "line-" + kind, type: "line", source: "rights",
+      "source-layer": "rights",
+      filter: ["==", ["get", "right_type"], kind],
+      paint: {"line-color": color, "line-width": 1.4}});
+  }
+  document.querySelectorAll("input[data-kind]").forEach(e => e.onchange = applyKindFilter);
+
+  const INDEX = await (await fetch("data/index.json")).json();
+  const sel = document.getElementById("pref");
+  INDEX.prefectures.forEach(p => { const o = document.createElement("option");
+    o.value = p.prefecture; o.textContent = `${p.prefecture} (${p.count})`;
+    o.dataset.code = p.code; sel.appendChild(o); });
+  sel.onchange = async () => {
+    const code = sel.selectedOptions[0].dataset.code;
+    if (!code){ DATA = null; renderCards([]); return; }
+    DATA = await (await fetch(`data/pref/${code}.geojson`)).json();
+    let b = [180, 90, -180, -90];
+    DATA.features.forEach(f => { const bb = f.properties.bbox;
+      if (bb){ b[0]=Math.min(b[0],bb[0]); b[1]=Math.min(b[1],bb[1]);
+               b[2]=Math.max(b[2],bb[2]); b[3]=Math.max(b[3],bb[3]); }});
+    map.fitBounds([[b[0],b[1]],[b[2],b[3]]], {padding: 30});
+    renderCards(DATA.features.map(f => f.properties));
+  };
+  document.getElementById("q").oninput = e => {
+    if (!DATA) return;
+    const q = e.target.value.trim();
+    renderCards(DATA.features.filter(f =>
+      !q || JSON.stringify(f.properties).includes(q)).map(f => f.properties));
+  };
+
+  map.on("click", e => {
+    const pt = [e.lngLat.lng, e.lngLat.lat];
+    if (marker) marker.remove();
+    marker = new maplibregl.Marker().setLngLat(pt).addTo(map);
+    const layers = Object.keys(COLORS).map(k => "fill-" + k)
+      .filter(id => map.getLayoutProperty(id, "visibility") !== "none");
+    const feats = map.queryRenderedFeatures(e.point, {layers});
+    const seen = new Set(), hits = [];
+    for (const f of feats){
+      const key = f.properties.prefecture + "|" + f.properties.license_no;
+      if (!seen.has(key)){ seen.add(key); hits.push(f.properties); }
+    }
+    hits.sort((a, b) => (a.area_ha ?? 1e9) - (b.area_ha ?? 1e9));
+    const box = document.getElementById("point");
+    box.style.display = "block";
+    box.innerHTML = `<b>Point ${pt[1].toFixed(5)}, ${pt[0].toFixed(5)}</b><br>` +
+      (hits.length ? `${hits.length} fishery right(s) cover this point (smallest area first)`
+                   : "Not inside any displayed fishery-right area (being outside does not mean fishing or collection is unrestricted)");
+    if (hits.length) renderCards(hits);
+  });
+});
+</script>
+</body>
+</html>
