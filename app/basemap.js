@@ -7,13 +7,16 @@ const BASEMAPS = [
   {id: "gsi-std", label: "地理院 標準地図", type: "raster",
    tiles: ["https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png"], maxzoom: 18,
    credit: "国土地理院 標準地図"},
-  {id: "gsi-vector", label: "地理院 ベクター（標準）", type: "gsi-vector",
+  {id: "gsi-vector", label: "地理院 ベクター（標準）", type: "vector-style",
    styleUrl: "https://gsi-cyberjapan.github.io/gsivectortile-mapbox-gl-js/std.json",
    credit: "国土地理院 地理院地図Vector"},
   {id: "gsi-photo", label: "地理院 航空写真", type: "raster",
    tiles: ["https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg"], maxzoom: 18,
    credit: "国土地理院 全国最新写真（シームレス）"},
-  {id: "osm", label: "OpenStreetMap", type: "raster",
+  {id: "osm-vector", label: "OpenStreetMap ベクター（OpenFreeMap）", type: "vector-style",
+   styleUrl: "https://tiles.openfreemap.org/styles/liberty",
+   credit: "OpenFreeMap © OpenMapTiles © OpenStreetMap contributors"},
+  {id: "osm", label: "OpenStreetMap ラスター", type: "raster",
    tiles: ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"], maxzoom: 19,
    credit: "© OpenStreetMap contributors"},
 ];
@@ -29,7 +32,7 @@ function initBasemap(map, anchorEl){
     o.value = b.id; o.textContent = b.label; sel.appendChild(o);
   }
   const layerIds = {};   // basemap id -> [layer ids]
-  let vectorLoaded = false;
+  const vectorLoaded = {};
 
   function firstOverlayLayer(){
     const layers = map.getStyle().layers || [];
@@ -45,23 +48,24 @@ function initBasemap(map, anchorEl){
     layerIds[b.id] = ["bm-" + b.id];
   }
   async function addVector(b){
-    if (vectorLoaded) return;
+    if (vectorLoaded[b.id]) return;
+    const pre = "bmv-" + b.id + "-";
     const style = await (await fetch(b.styleUrl)).json();
     if (style.glyphs && map.setGlyphs) map.setGlyphs(style.glyphs);
     if (style.sprite && map.setSprite) map.setSprite(style.sprite);
     for (const [name, src] of Object.entries(style.sources || {})){
-      if (!map.getSource("bmv-" + name))
-        map.addSource("bmv-" + name, {...src, attribution: b.credit});
+      if (!map.getSource(pre + name))
+        map.addSource(pre + name, {...src, attribution: b.credit});
     }
     layerIds[b.id] = [];
     for (const layer of style.layers || []){
-      const l = {...layer, id: "bmv-" + layer.id,
+      const l = {...layer, id: pre + layer.id,
         layout: {...(layer.layout || {}), visibility: "none"}};
-      if (l.source) l.source = "bmv-" + l.source;
+      if (l.source) l.source = pre + l.source;
       try { map.addLayer(l, firstOverlayLayer()); layerIds[b.id].push(l.id); }
       catch (e) { /* 対応できないレイヤは飛ばす */ }
     }
-    vectorLoaded = true;
+    vectorLoaded[b.id] = true;
   }
   async function show(id){
     const b = BASEMAPS.find(x => x.id === id);
