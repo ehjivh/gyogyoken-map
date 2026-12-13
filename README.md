@@ -26,9 +26,9 @@
 | `app/japan.html` | 全国版（GeoJSON）。初期表示は概観データ、都道府県選択で詳細を読み込む |
 | `app/index.html` | 和歌山県版（263件）。最初の試作 |
 
-PMTiles本体（`app/data/gyogyoken.pmtiles`、約13MB、z4–12）はバイナリのため
-リポジトリに未収録である。通常のgitで追加するかReleaseアセットに置くこと。
+PMTiles本体（`app/data/gyogyoken.pmtiles`、約13MB、z4–12）はリポジトリに収録済みである。
 配信サーバーはHTTP Rangeリクエスト対応が必要（GitHub Pages・Cloudflare Pages等は対応）。
+GitHub Pagesではリポジトリ直下の`index.html`からPMTiles版へ転送する。
 PMTiles収録は14,135件で、和歌山県 和共第22号は元図形が退化（面積0）のため含まれない。
 
 ## データ
