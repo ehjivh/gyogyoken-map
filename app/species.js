@@ -89,29 +89,39 @@ function speciesPanel(p){
     (byCat[cat] = byCat[cat] || []).push(s);
   }
   const order = ["貝","ウニ・ナマコ","タコ・イカ","エビ・カニ","魚","海藻","その他"];
-  let html = `<div class="sp-head">採捕できないもの（判定日: 今日）</div>`;
+  const today = new Date();
+  const dateLabel = `${today.getFullYear()}年${today.getMonth()+1}月${today.getDate()}日`;
+  let html = `<div class="sp-panel"><div class="sp-head">この区域で採捕できない生物<span class="sp-date">判定日 ${dateLabel}</span></div>`;
   for (const cat of order){
     if (!byCat[cat]) continue;
-    html += `<div class="sp-cat">${cat}</div><div class="sp-grid">`;
+    html += `<div class="sp-cat">${cat}<span class="sp-count">${byCat[cat].length}種</span></div><ul class="sp-list">`;
     for (const s of byCat[cat]){
       const banned = NATIONAL_BAN.some(b => s.name.includes(b) || (b === "シラスウナギ" && s.name.includes("うなぎ")));
-      const reason = banned ? "全国で採捕禁止"
-        : (s.season && s.season.inSeason === false) ? "漁期外（対象生物）"
-        : "漁業権の対象";
-      html += `<div class="sp-card"><span class="sp-x">×</span><div class="sp-name">${esc(s.name)}</div><div class="sp-reason">${reason}</div></div>`;
+      const offSeason = !banned && s.season && s.season.inSeason === false;
+      const reason = banned ? "全国一律禁止" : offSeason ? "漁期外" : "漁業権の対象";
+      const cls = banned ? "sp-tag-ban" : offSeason ? "sp-tag-off" : "sp-tag-right";
+      const season = s.season && s.season.label && s.season.label !== "周年"
+        ? `<span class="sp-season">漁期 ${esc(s.season.label)}</span>` : "";
+      html += `<li class="sp-row"><span class="sp-name">${esc(s.name)}${season}</span><span class="sp-tag ${cls}">${reason}</span></li>`;
     }
-    html += `</div>`;
+    html += `</ul>`;
   }
-  if (gears.length) html += `<div class="sp-note">漁法: ${esc([...new Set(gears)].join("、"))}</div>`;
-  html += `<div class="sp-note">上にない生物は、この漁業権の対象として記載がない。ただし都道府県漁業調整規則・海区漁業調整委員会指示・遊漁規則等で別途規制される場合があるため、「取れる」とは限らない。あわび・なまこ・シラスウナギは漁業法の特定水産動植物で、許可・漁業権等によらなければ全国で採捕できない。</div>`;
+  if (gears.length) html += `<div class="sp-note">記載のある漁法: ${esc([...new Set(gears)].join("、"))}</div>`;
+  html += `<div class="sp-note">上にない生物は、この漁業権の対象として記載がない。ただし都道府県漁業調整規則・海区漁業調整委員会指示・遊漁規則等で別途規制される場合があるため、「取れる」とは限らない。あわび・なまこ・シラスウナギは漁業法の特定水産動植物で、許可・漁業権等によらなければ全国で採捕できない。</div></div>`;
   return html;
 }
 const SPECIES_CSS = `
-  .sp-head{font-size:13px;font-weight:bold;margin-top:8px;color:#8b1a1a}
-  .sp-cat{font-size:11px;color:#666;margin:6px 0 3px}
-  .sp-grid{display:flex;flex-wrap:wrap;gap:5px}
-  .sp-card{position:relative;background:#fdf0f0;border:1px solid #e5a3a3;border-radius:8px;padding:6px 8px;min-width:64px;text-align:center}
-  .sp-x{position:absolute;top:1px;right:5px;color:#c62828;font-weight:bold;font-size:13px}
-  .sp-name{font-size:13px;font-weight:bold;margin-top:6px}
-  .sp-reason{font-size:10px;color:#c62828}
+  .sp-panel{margin-top:10px;border-left:3px solid #2b7bbb;padding:2px 0 2px 10px}
+  .sp-head{font-size:13px;font-weight:bold;color:#1d4e6b;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .sp-date{font-size:11px;font-weight:normal;color:#777;white-space:nowrap}
+  .sp-cat{font-size:11px;font-weight:bold;color:#555;margin:8px 0 2px}
+  .sp-count{font-weight:normal;color:#999;margin-left:6px}
+  .sp-list{list-style:none;margin:0;padding:0}
+  .sp-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:3px 0;border-bottom:1px dotted #ddd}
+  .sp-name{font-size:13px}
+  .sp-season{font-size:11px;color:#888;margin-left:6px}
+  .sp-tag{font-size:10px;line-height:1.4;padding:1px 7px;border-radius:999px;white-space:nowrap}
+  .sp-tag-ban{background:#8b1a1a;color:#fff}
+  .sp-tag-right{border:1px solid #2b7bbb;color:#1d4e6b}
+  .sp-tag-off{border:1px solid #c98a1b;color:#8a5f10}
   .sp-note{font-size:11px;color:#555;margin-top:6px;line-height:1.5}`;
